@@ -1,0 +1,1300 @@
+<!doctype html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academic Performance Evaluation Platform</title>
+  <meta name="description" content="Academic Performance Evaluation Platform - Professional graduation-level system for KPI-based academic evaluation, analytics, and quality assurance.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link id="bootstrapLtr" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link id="bootstrapRtl" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet" disabled>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <header class="sticky-top border-bottom glass-nav">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+          <span class="brand-mark">APE</span>
+          <span class="fw-semibold">Academic Performance Evaluation Platform</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav ms-auto me-3">
+            <li class="nav-item"><a class="nav-link" href="#modules">Modules</a></li>
+            <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboards</a></li>
+            <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+            <li class="nav-item"><a class="nav-link" href="#requirements">Requirements</a></li>
+            <li class="nav-item"><a class="nav-link" href="#erd">Database</a></li>
+            <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button id="themeToggle" class="btn btn-sm btn-outline-primary" type="button">
+              <i class="bi bi-moon-stars"></i>
+              <span>Dark</span>
+            </button>
+            <button id="rtlToggle" class="btn btn-sm btn-outline-secondary" type="button">RTL</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero-section" id="landing">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <p class="eyebrow">Syrian Virtual University | Ministry of Higher Education - Syrian Arab Republic</p>
+            <h1 class="display-5 fw-bold">Academic Performance Evaluation Platform</h1>
+            <p class="lead text-muted">A production-grade, KPI-driven platform that empowers academic leaders, instructors, and students with continuous performance intelligence, early warning alerts, and data-driven quality improvement.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <button class="btn btn-primary btn-lg">Request Demo</button>
+              <button class="btn btn-outline-primary btn-lg">Download Brief</button>
+            </div>
+            <div class="hero-meta mt-4">
+              <div>
+                <span class="meta-label">Course</span>
+                <strong>ITE_BPR601_F24</strong>
+              </div>
+              <div>
+                <span class="meta-label">Instructor</span>
+                <strong>Dr. Mohammad Al-Shayta</strong>
+              </div>
+              <div>
+                <span class="meta-label">Students</span>
+                <strong>Ghufran_267526 | Banan_154555 | Tarek_152929</strong>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-card card-elevated" data-reveal>
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                  <p class="text-uppercase text-muted small mb-1">KPI Attainment</p>
+                  <h3 class="fw-semibold mb-0">86.4%</h3>
+                </div>
+                <span class="badge badge-soft-success">+6.2% QoQ</span>
+              </div>
+              <div class="progress mb-3" role="progressbar" aria-label="KPI attainment">
+                <div class="progress-bar" style="width: 86%"></div>
+              </div>
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="stat-card">
+                    <span class="text-muted small">At-Risk Students</span>
+                    <h5 class="mb-0">14</h5>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <span class="text-muted small">Avg Attendance</span>
+                    <h5 class="mb-0">88.2%</h5>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <span class="text-muted small">Active Courses</span>
+                    <h5 class="mb-0">42</h5>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="stat-card">
+                    <span class="text-muted small">Feedback Score</span>
+                    <h5 class="mb-0">4.6 / 5</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-3 d-flex align-items-center justify-content-between">
+                <small class="text-muted">Last refresh: <span id="refreshTime">just now</span></small>
+                <button class="btn btn-sm btn-outline-primary">View Dashboard</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="purpose">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Project Purpose</h2>
+          <p class="section-subtitle">A unified academic evaluation ecosystem that aligns KPIs, teaching quality, and student outcomes.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h5>Measure Outcomes</h5>
+              <p class="text-muted">Quantify achievement of academic objectives through weighted KPIs and continuous evidence capture.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h5>Improve Quality</h5>
+              <p class="text-muted">Provide insights to refine curricula, teaching methodologies, and institutional performance.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h5>Early Intervention</h5>
+              <p class="text-muted">Detect learning gaps early, trigger alerts, and deliver tailored recommendations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="roles">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">RBAC Roles & Permissions</h2>
+          <p class="section-subtitle">Role-based access control with auditable actions, scoped dashboards, and data security.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="role-card">
+              <h5>Admin</h5>
+              <ul>
+                <li>User, role, permission management</li>
+                <li>Faculties, departments, courses</li>
+                <li>KPI definition & weighting</li>
+                <li>Global dashboards & audit logs</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="role-card">
+              <h5>Instructor</h5>
+              <ul>
+                <li>Course sections & assessments</li>
+                <li>Grades, attendance, analytics</li>
+                <li>Learning gap monitoring</li>
+                <li>Recommendations & alerts</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="role-card">
+              <h5>Student</h5>
+              <ul>
+                <li>Personal performance dashboard</li>
+                <li>Compare with class averages</li>
+                <li>Recommendations & goals</li>
+                <li>Notifications & feedback</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="role-card">
+              <h5>Quality Officer</h5>
+              <ul>
+                <li>Department/faculty reports</li>
+                <li>Success & failure analytics</li>
+                <li>Curriculum performance gaps</li>
+                <li>Compliance KPIs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="modules">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Core Modules</h2>
+          <p class="section-subtitle">Modern SaaS-style dashboards, analytics, and workflow automation.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-house-door"></i>
+              <h6>Landing & Authentication</h6>
+              <p>Branded entry, multi-factor login, and role-aware onboarding.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-speedometer2"></i>
+              <h6>Role Dashboards</h6>
+              <p>KPI summary cards, alerts, and personalized insights.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-journal-text"></i>
+              <h6>Courses & Sections</h6>
+              <p>Course setup, sections, schedules, and instructor allocation.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-clipboard-check"></i>
+              <h6>Grades & Assessments</h6>
+              <p>Weighted assessment tracking with audit logs.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-calendar2-check"></i>
+              <h6>Attendance</h6>
+              <p>Attendance capture with automated warnings.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-diagram-3"></i>
+              <h6>KPI Builder</h6>
+              <p>Custom indicators, formulas, thresholds, and weights.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-graph-up-arrow"></i>
+              <h6>Analytics & Reports</h6>
+              <p>Trend analysis, cohorts, export to PDF/Excel.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" data-reveal>
+            <div class="module-card">
+              <i class="bi bi-bell"></i>
+              <h6>Notifications Center</h6>
+              <p>Targeted alerts, reminders, and interventions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="dashboard">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Dashboard Preview</h2>
+          <p class="section-subtitle">A responsive layout with sidebar navigation, top controls, and KPI tiles.</p>
+        </div>
+        <div class="app-shell" data-reveal>
+          <aside class="app-sidebar">
+            <div class="app-logo">SVU | APE</div>
+            <nav class="app-nav">
+              <a class="active" href="#">Overview</a>
+              <a href="#">Students</a>
+              <a href="#">Courses</a>
+              <a href="#">KPI Builder</a>
+              <a href="#">Reports</a>
+              <a href="#">Settings</a>
+            </nav>
+            <div class="app-footer">
+              <span class="badge badge-soft-info">Quality Officer</span>
+            </div>
+          </aside>
+          <div class="app-main">
+            <div class="app-topbar">
+              <div>
+                <h6 class="mb-1">Academic Performance Dashboard</h6>
+                <small class="text-muted">Spring 2026 | Faculty of Informatics</small>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-sm btn-outline-secondary">Export PDF</button>
+                <button class="btn btn-sm btn-primary">New KPI</button>
+              </div>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-3">
+                <div class="kpi-card">
+                  <span>Overall KPI</span>
+                  <h4>86%</h4>
+                  <small class="text-success">+4.1%</small>
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="kpi-card">
+                  <span>Graduation Rate</span>
+                  <h4>92%</h4>
+                  <small class="text-success">+1.8%</small>
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="kpi-card">
+                  <span>At-Risk</span>
+                  <h4>14</h4>
+                  <small class="text-warning">Needs review</small>
+                </div>
+              </div>
+              <div class="col-md-3">
+                <div class="kpi-card">
+                  <span>Attendance</span>
+                  <h4>88%</h4>
+                  <small class="text-success">Stable</small>
+                </div>
+              </div>
+            </div>
+            <div class="row g-3 mt-2">
+              <div class="col-lg-8">
+                <div class="card-elevated h-100">
+                  <div class="d-flex align-items-center justify-content-between mb-2">
+                    <h6 class="mb-0">Performance Trend</h6>
+                    <span class="badge badge-soft-primary">Last 6 semesters</span>
+                  </div>
+                  <canvas id="trendChart" height="140"></canvas>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="card-elevated h-100">
+                  <h6>Recent Evaluations</h6>
+                  <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                      <thead>
+                        <tr>
+                          <th>Course</th>
+                          <th>KPI</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Data Mining</td>
+                          <td>84%</td>
+                          <td><span class="badge badge-soft-success">On Track</span></td>
+                        </tr>
+                        <tr>
+                          <td>Networks</td>
+                          <td>71%</td>
+                          <td><span class="badge badge-soft-warning">Watch</span></td>
+                        </tr>
+                        <tr>
+                          <td>AI Systems</td>
+                          <td>93%</td>
+                          <td><span class="badge badge-soft-success">Strong</span></td>
+                        </tr>
+                        <tr>
+                          <td>Software Eng.</td>
+                          <td>62%</td>
+                          <td><span class="badge badge-soft-danger">At Risk</span></td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="analytics">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Analytics & Reports</h2>
+          <p class="section-subtitle">Interactive charts, filters, and export-ready reports for leadership decisions.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6 class="mb-3">Department KPI Distribution</h6>
+              <canvas id="kpiBarChart" height="220"></canvas>
+            </div>
+          </div>
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6 class="mb-3">Completion Status</h6>
+              <canvas id="completionPie" height="220"></canvas>
+            </div>
+          </div>
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6 class="mb-3">Learning Gaps</h6>
+              <canvas id="gapDonut" height="220"></canvas>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-2">
+          <div class="col-lg-8" data-reveal>
+            <div class="card-elevated">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="mb-0">Reports Center</h6>
+                <div class="d-flex gap-2">
+                  <button class="btn btn-sm btn-outline-secondary">Export PDF</button>
+                  <button class="btn btn-sm btn-outline-secondary">Export Excel</button>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th>Report</th>
+                      <th>Owner</th>
+                      <th>Last Updated</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Faculty KPI Summary</td>
+                      <td>Quality Office</td>
+                      <td>Jan 18, 2026</td>
+                      <td><span class="badge badge-soft-success">Published</span></td>
+                    </tr>
+                    <tr>
+                      <td>At-Risk Cohort</td>
+                      <td>Advising</td>
+                      <td>Jan 21, 2026</td>
+                      <td><span class="badge badge-soft-warning">Review</span></td>
+                    </tr>
+                    <tr>
+                      <td>Course Assessment Audit</td>
+                      <td>Instructor</td>
+                      <td>Jan 23, 2026</td>
+                      <td><span class="badge badge-soft-info">Draft</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6 class="mb-3">Early Warning Rules</h6>
+              <ul class="list-unstyled warning-rules">
+                <li><span class="badge badge-soft-danger">Rule</span> Grade &lt; 50 OR Attendance &lt; 70% triggers alert</li>
+                <li><span class="badge badge-soft-warning">Rule</span> KPI below 60% for two weeks</li>
+                <li><span class="badge badge-soft-info">Rule</span> Sudden drop &gt; 15% in trend line</li>
+              </ul>
+              <button class="btn btn-sm btn-outline-primary w-100 mt-2">Configure Rules</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="students">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Students Management</h2>
+          <p class="section-subtitle">Search, filter, and monitor student performance with real-time risk status.</p>
+        </div>
+        <div class="card-elevated" data-reveal>
+          <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+            <div class="input-group w-auto">
+              <span class="input-group-text"><i class="bi bi-search"></i></span>
+              <input id="studentSearch" class="form-control" type="search" placeholder="Search by name, ID, or program">
+            </div>
+            <div class="d-flex gap-2">
+              <select class="form-select form-select-sm">
+                <option>All Programs</option>
+                <option>Informatics</option>
+                <option>Business</option>
+                <option>Engineering</option>
+              </select>
+              <button class="btn btn-sm btn-outline-secondary">Filter</button>
+              <button class="btn btn-sm btn-outline-secondary">Export</button>
+            </div>
+          </div>
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>ID</th>
+                  <th>Program</th>
+                  <th>Grade</th>
+                  <th>Attendance</th>
+                  <th>Risk</th>
+                </tr>
+              </thead>
+              <tbody id="studentsTableBody"></tbody>
+            </table>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <small id="studentsCount" class="text-muted">Showing 0 of 0</small>
+            <nav>
+              <ul id="studentsPagination" class="pagination pagination-sm mb-0"></ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kpi-builder">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">KPI Builder</h2>
+          <p class="section-subtitle">Design indicators, apply weights, and align with program outcomes.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7" data-reveal>
+            <div class="card-elevated">
+              <h6 class="mb-3">Active KPI Indicators</h6>
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th>Indicator</th>
+                      <th>Weight</th>
+                      <th>Threshold</th>
+                      <th>Owner</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Learning Outcome Attainment</td>
+                      <td>30%</td>
+                      <td>75%</td>
+                      <td>Quality Office</td>
+                    </tr>
+                    <tr>
+                      <td>Assessment Completion</td>
+                      <td>20%</td>
+                      <td>90%</td>
+                      <td>Instructor</td>
+                    </tr>
+                    <tr>
+                      <td>Attendance Compliance</td>
+                      <td>15%</td>
+                      <td>80%</td>
+                      <td>Department</td>
+                    </tr>
+                    <tr>
+                      <td>Student Satisfaction</td>
+                      <td>20%</td>
+                      <td>4.0/5</td>
+                      <td>QA Office</td>
+                    </tr>
+                    <tr>
+                      <td>Curriculum Coverage</td>
+                      <td>15%</td>
+                      <td>85%</td>
+                      <td>Chair</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5" data-reveal>
+            <div class="card-elevated h-100">
+              <h6 class="mb-3">Add New KPI</h6>
+              <form class="kpi-form">
+                <div class="mb-3">
+                  <label class="form-label">Indicator Name</label>
+                  <input class="form-control" placeholder="e.g., Graduation Rate">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Weight</label>
+                  <input class="form-control" placeholder="e.g., 15%">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Rule</label>
+                  <input class="form-control" placeholder="e.g., KPI &lt; 70%">
+                </div>
+                <button type="button" class="btn btn-primary w-100">Save KPI</button>
+              </form>
+              <div class="mt-4">
+                <h6>Smart Recommendations</h6>
+                <ul class="list-unstyled">
+                  <li>Automate alerts for KPI drops over 10%.</li>
+                  <li>Link student satisfaction with course redesign tasks.</li>
+                  <li>Integrate attendance trends into performance score.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="notifications">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Notifications Center</h2>
+          <p class="section-subtitle">Targeted alerts for students, instructors, and quality officers.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated">
+              <h6 class="mb-3">Recent Alerts</h6>
+              <div class="notification-list">
+                <div class="notification-item">
+                  <span class="badge badge-soft-danger">High</span>
+                  <div>
+                    <strong>Attendance below 70%</strong>
+                    <p class="text-muted mb-0">Student: Hala N. | Course: Networks</p>
+                  </div>
+                </div>
+                <div class="notification-item">
+                  <span class="badge badge-soft-warning">Medium</span>
+                  <div>
+                    <strong>KPI dip detected</strong>
+                    <p class="text-muted mb-0">Data Mining KPI dropped 12% week-over-week.</p>
+                  </div>
+                </div>
+                <div class="notification-item">
+                  <span class="badge badge-soft-info">Info</span>
+                  <div>
+                    <strong>Recommendation generated</strong>
+                    <p class="text-muted mb-0">Assign supplemental lab for Module 3.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated">
+              <h6 class="mb-3">Audit Log (Grades)</h6>
+              <div class="table-responsive">
+                <table class="table table-sm align-middle">
+                  <thead>
+                    <tr>
+                      <th>Action</th>
+                      <th>User</th>
+                      <th>Timestamp</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Updated Midterm Grade</td>
+                      <td>Dr. Ali H.</td>
+                      <td>Jan 24, 2026 14:12</td>
+                    </tr>
+                    <tr>
+                      <td>Attendance Batch Import</td>
+                      <td>Admin</td>
+                      <td>Jan 23, 2026 09:05</td>
+                    </tr>
+                    <tr>
+                      <td>Assessment Weight Change</td>
+                      <td>Quality Officer</td>
+                      <td>Jan 21, 2026 17:44</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="requirements">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Functional & Non-Functional Requirements</h2>
+          <p class="section-subtitle">Structured requirements aligned with governance, analytics, and scalability.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Functional Requirements</h6>
+              <ul class="requirements-list">
+                <li>RBAC for Admin, Instructor, Student, Quality Officer roles.</li>
+                <li>Manage faculties, departments, courses, semesters, and sections.</li>
+                <li>Assessment setup, grades entry, attendance tracking.</li>
+                <li>KPI definition, weighting, and evaluation rules.</li>
+                <li>Analytics dashboards with chart visualizations.</li>
+                <li>Early warning alerts and recommendation engine.</li>
+                <li>Notifications center with targeting and read status.</li>
+                <li>Audit logs for grade edits and KPI changes.</li>
+                <li>Reports export to PDF and Excel.</li>
+                <li>Seed data for demo, onboarding, and testing.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Non-Functional Requirements</h6>
+              <ul class="requirements-list">
+                <li>Security: hashed passwords, MFA-ready, role isolation.</li>
+                <li>Scalability: modular services and queue-ready jobs.</li>
+                <li>Availability: 99.5% uptime with backups.</li>
+                <li>Performance: dashboards load under 2 seconds.</li>
+                <li>Auditability: immutable logs with actor/time data.</li>
+                <li>Accessibility: WCAG 2.1 AA, RTL support.</li>
+                <li>Compliance: academic data privacy policies.</li>
+                <li>Observability: logging, monitoring, and alerts.</li>
+                <li>Maintainability: documented APIs and services.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="user-stories">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">User Stories</h2>
+          <p class="section-subtitle">Representative stories for each role.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Admin</h6>
+              <ul class="requirements-list">
+                <li>As Admin, I assign roles and permissions to protect data.</li>
+                <li>As Admin, I configure departments and courses.</li>
+                <li>As Admin, I view system-wide KPI dashboards.</li>
+                <li>As Admin, I review audit logs for compliance.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Instructor</h6>
+              <ul class="requirements-list">
+                <li>As Instructor, I enter grades and attendance quickly.</li>
+                <li>As Instructor, I monitor learning gaps per section.</li>
+                <li>As Instructor, I export reports for advising.</li>
+                <li>As Instructor, I receive alerts on at-risk students.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Student</h6>
+              <ul class="requirements-list">
+                <li>As Student, I view grades and attendance in one place.</li>
+                <li>As Student, I compare anonymously to class averages.</li>
+                <li>As Student, I receive improvement recommendations.</li>
+                <li>As Student, I track progress toward KPIs.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Quality Officer</h6>
+              <ul class="requirements-list">
+                <li>As Quality Officer, I analyze program success rates.</li>
+                <li>As Quality Officer, I detect curriculum gaps.</li>
+                <li>As Quality Officer, I generate compliance reports.</li>
+                <li>As Quality Officer, I propose interventions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="erd">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Database ERD & SQL Schema</h2>
+          <p class="section-subtitle">Normalized schema supporting RBAC, courses, assessments, KPIs, and analytics.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-5" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>ERD Description</h6>
+              <pre class="code-block">users -> roles (many-to-many)
+roles -> permissions (many-to-many)
+faculties -> departments -> courses -> sections
+semesters -> sections
+sections -> enrollments -> grades -> assessments
+sections -> attendance
+courses -> kpis -> kpi_rules
+users -> notifications
+users -> audit_logs</pre>
+              <p class="text-muted small">Primary keys are UUIDs, with foreign keys on all relationship tables for integrity.</p>
+            </div>
+          </div>
+          <div class="col-lg-7" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>SQL Schema (Core Tables)</h6>
+              <pre class="code-block">CREATE TABLE roles (
+  id CHAR(36) PRIMARY KEY,
+  name VARCHAR(80) UNIQUE NOT NULL,
+  description VARCHAR(255),
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE permissions (
+  id CHAR(36) PRIMARY KEY,
+  name VARCHAR(100) UNIQUE NOT NULL,
+  description VARCHAR(255),
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE role_user (
+  role_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
+  PRIMARY KEY (role_id, user_id)
+);
+
+CREATE TABLE permission_role (
+  permission_id CHAR(36) NOT NULL,
+  role_id CHAR(36) NOT NULL,
+  PRIMARY KEY (permission_id, role_id)
+);
+
+CREATE TABLE users (
+  id CHAR(36) PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  email VARCHAR(150) UNIQUE NOT NULL,
+  password VARCHAR(255) NOT NULL,
+  status VARCHAR(20) DEFAULT 'active',
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE faculties (
+  id CHAR(36) PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE departments (
+  id CHAR(36) PRIMARY KEY,
+  faculty_id CHAR(36) NOT NULL,
+  name VARCHAR(120) NOT NULL,
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE courses (
+  id CHAR(36) PRIMARY KEY,
+  department_id CHAR(36) NOT NULL,
+  code VARCHAR(20) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  credits INT NOT NULL,
+  created_at TIMESTAMP NULL,
+  updated_at TIMESTAMP NULL
+);
+
+CREATE TABLE semesters (
+  id CHAR(36) PRIMARY KEY,
+  name VARCHAR(40) NOT NULL,
+  start_date DATE NOT NULL,
+  end_date DATE NOT NULL
+);
+
+CREATE TABLE sections (
+  id CHAR(36) PRIMARY KEY,
+  course_id CHAR(36) NOT NULL,
+  semester_id CHAR(36) NOT NULL,
+  instructor_id CHAR(36) NOT NULL,
+  section_code VARCHAR(20) NOT NULL,
+  capacity INT NOT NULL
+);
+
+CREATE TABLE enrollments (
+  id CHAR(36) PRIMARY KEY,
+  section_id CHAR(36) NOT NULL,
+  student_id CHAR(36) NOT NULL,
+  status VARCHAR(20) DEFAULT 'active'
+);
+
+CREATE TABLE assessments (
+  id CHAR(36) PRIMARY KEY,
+  course_id CHAR(36) NOT NULL,
+  type VARCHAR(80) NOT NULL,
+  weight DECIMAL(5,2) NOT NULL,
+  max_score INT NOT NULL
+);
+
+CREATE TABLE grades (
+  id CHAR(36) PRIMARY KEY,
+  enrollment_id CHAR(36) NOT NULL,
+  assessment_id CHAR(36) NOT NULL,
+  score DECIMAL(6,2) NOT NULL,
+  graded_by CHAR(36) NOT NULL,
+  graded_at TIMESTAMP NULL
+);
+
+CREATE TABLE attendance (
+  id CHAR(36) PRIMARY KEY,
+  enrollment_id CHAR(36) NOT NULL,
+  attendance_date DATE NOT NULL,
+  status VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE kpis (
+  id CHAR(36) PRIMARY KEY,
+  course_id CHAR(36) NOT NULL,
+  name VARCHAR(150) NOT NULL,
+  weight DECIMAL(5,2) NOT NULL,
+  target DECIMAL(6,2) NOT NULL
+);
+
+CREATE TABLE kpi_rules (
+  id CHAR(36) PRIMARY KEY,
+  kpi_id CHAR(36) NOT NULL,
+  rule_expression VARCHAR(255) NOT NULL,
+  severity VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE notifications (
+  id CHAR(36) PRIMARY KEY,
+  user_id CHAR(36) NOT NULL,
+  title VARCHAR(150) NOT NULL,
+  body TEXT NOT NULL,
+  severity VARCHAR(20) NOT NULL,
+  is_read BOOLEAN DEFAULT FALSE,
+  created_at TIMESTAMP NULL
+);
+
+CREATE TABLE audit_logs (
+  id CHAR(36) PRIMARY KEY,
+  user_id CHAR(36) NOT NULL,
+  action VARCHAR(150) NOT NULL,
+  context TEXT,
+  created_at TIMESTAMP NULL
+);</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="wireframes">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Page-by-Page Wireframe Descriptions</h2>
+          <p class="section-subtitle">High-level UI guidance for each main page.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Landing Page</h6>
+              <ul class="requirements-list">
+                <li>Hero with KPI headline, CTA, and key metrics.</li>
+                <li>Trust badges for SVU and Ministry alignment.</li>
+                <li>Feature grid and workflow explanation.</li>
+                <li>Testimonials or accreditation highlights.</li>
+              </ul>
+              <h6 class="mt-4">Authentication</h6>
+              <ul class="requirements-list">
+                <li>Clean login/register with role hinting.</li>
+                <li>MFA-ready component and remember device option.</li>
+                <li>Background gradient with academic imagery.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Role Dashboards</h6>
+              <ul class="requirements-list">
+                <li>Sidebar, top nav, KPI cards, charts, and tasks.</li>
+                <li>Quick actions for data entry and exports.</li>
+                <li>Recent activity and alerts panel.</li>
+              </ul>
+              <h6 class="mt-4">Students Management</h6>
+              <ul class="requirements-list">
+                <li>Searchable table with filters and pagination.</li>
+                <li>Risk badges and quick-view drawer.</li>
+                <li>Bulk actions for advisors.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Courses & Sections</h6>
+              <ul class="requirements-list">
+                <li>Course catalog list, section grid, schedules.</li>
+                <li>Assign instructors and set capacities.</li>
+              </ul>
+              <h6 class="mt-4">Grades & Assessments</h6>
+              <ul class="requirements-list">
+                <li>Assessment builder with weights.</li>
+                <li>Grade entry table and audit trail.</li>
+              </ul>
+              <h6 class="mt-4">Attendance</h6>
+              <ul class="requirements-list">
+                <li>Session timeline with attendance status tags.</li>
+                <li>Auto-alert for threshold violations.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>KPI Builder</h6>
+              <ul class="requirements-list">
+                <li>Formula editor, weight sliders, rule triggers.</li>
+                <li>Preview panel with impact forecast.</li>
+              </ul>
+              <h6 class="mt-4">Analytics & Reports</h6>
+              <ul class="requirements-list">
+                <li>Chart filters by department, course, cohort.</li>
+                <li>Report templates with export actions.</li>
+              </ul>
+              <h6 class="mt-4">Notifications</h6>
+              <ul class="requirements-list">
+                <li>Inbox layout with severity tabs.</li>
+                <li>Recommendation details and actions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Laravel Backend Architecture</h2>
+          <p class="section-subtitle">Clean architecture with service layer, policy authorization, and audit-ready logging.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Recommended Folder Structure</h6>
+              <pre class="code-block">app/
+  Http/
+    Controllers/
+      Admin/
+      Instructor/
+      Student/
+      Reports/
+    Requests/
+    Middleware/
+  Models/
+  Policies/
+  Services/
+    Analytics/
+    KPI/
+    Notifications/
+    Reports/
+  Jobs/
+  Events/
+  Listeners/
+  Observers/
+  Notifications/
+  Providers/
+
+routes/
+  web.php
+  api.php
+  admin.php
+  instructor.php
+  student.php</pre>
+            </div>
+          </div>
+          <div class="col-lg-5" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Core Components</h6>
+              <ul class="requirements-list">
+                <li>Auth: Laravel Breeze or Fortify with Sanctum.</li>
+                <li>Policies: Gate-based checks for RBAC.</li>
+                <li>Services: KPI scoring, early warning logic.</li>
+                <li>Observers: Audit log creation on model updates.</li>
+                <li>Queues: Report generation and notifications.</li>
+                <li>API: REST endpoints for dashboards.</li>
+              </ul>
+              <h6 class="mt-3">Key Controllers</h6>
+              <ul class="requirements-list">
+                <li>UserController, RoleController, PermissionController</li>
+                <li>CourseController, SectionController, EnrollmentController</li>
+                <li>AssessmentController, GradeController, AttendanceController</li>
+                <li>KpiController, ReportController, NotificationController</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ui-library">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">UI Component Library</h2>
+          <p class="section-subtitle">Reusable, consistent components for a production-ready interface.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Core Components</h6>
+              <ul class="requirements-list">
+                <li>Sidebar + top navbar</li>
+                <li>KPI cards and stats tiles</li>
+                <li>Data tables with filters</li>
+                <li>Chart widgets</li>
+                <li>Alert banners & badges</li>
+                <li>Modal dialogs and drawers</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Forms & Inputs</h6>
+              <ul class="requirements-list">
+                <li>Multi-step forms</li>
+                <li>Date pickers and range filters</li>
+                <li>Weight sliders and toggles</li>
+                <li>Inline validation states</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Utilities</h6>
+              <ul class="requirements-list">
+                <li>Toast notifications</li>
+                <li>Export buttons</li>
+                <li>Empty state panels</li>
+                <li>Audit log timeline</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="landing-copy">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Landing Page Content Text</h2>
+          <p class="section-subtitle">Ready-to-use copy for the public-facing page.</p>
+        </div>
+        <div class="card-elevated" data-reveal>
+          <pre class="code-block">Headline: Elevate Academic Quality with KPI-Driven Insight
+Subheadline: Empower leadership, instructors, and students with real-time analytics, early warnings, and evidence-based decisions.
+Primary CTA: Request Demo
+Secondary CTA: Download Program Brief
+Key Value Points:
+- Continuous monitoring of learning outcomes and teaching quality.
+- Early warning alerts to prevent student underperformance.
+- Role-based dashboards for every stakeholder.
+- Exportable reports aligned with accreditation needs.
+Social Proof: Trusted by SVU academic leadership and quality assurance teams.</pre>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">5-Month Implementation Timeline</h2>
+          <p class="section-subtitle">Weekly milestones, deliverables, testing, and deployment plan.</p>
+        </div>
+        <div class="card-elevated" data-reveal>
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead>
+                <tr>
+                  <th>Week</th>
+                  <th>Milestone</th>
+                  <th>Deliverables</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Discovery & Scope</td><td>Requirements workshops, KPI inventory, risk register</td></tr>
+                <tr><td>2</td><td>UX Research</td><td>User journeys, persona validation, IA map</td></tr>
+                <tr><td>3</td><td>Wireframes</td><td>Low-fidelity wireframes for all pages</td></tr>
+                <tr><td>4</td><td>Visual Design</td><td>Design system, UI kit, RTL guidelines</td></tr>
+                <tr><td>5</td><td>Front-end Setup</td><td>Bootstrap theme, layout scaffolding</td></tr>
+                <tr><td>6</td><td>Auth & RBAC</td><td>Laravel Breeze/Fortify, roles & permissions</td></tr>
+                <tr><td>7</td><td>Core Data Models</td><td>Migrations for courses, sections, semesters</td></tr>
+                <tr><td>8</td><td>Assessments</td><td>Assessment builder, grade entry UI</td></tr>
+                <tr><td>9</td><td>Attendance</td><td>Attendance service and alerts</td></tr>
+                <tr><td>10</td><td>KPI Engine</td><td>KPI scoring, rule evaluation service</td></tr>
+                <tr><td>11</td><td>Dashboards</td><td>Role-based dashboards, summary cards</td></tr>
+                <tr><td>12</td><td>Analytics</td><td>Chart.js reports, filters, export hooks</td></tr>
+                <tr><td>13</td><td>Notifications</td><td>Notification center, email/SMS hooks</td></tr>
+                <tr><td>14</td><td>Audit Logs</td><td>Observer-based audit tracking</td></tr>
+                <tr><td>15</td><td>QA Testing</td><td>Unit tests, feature tests, security review</td></tr>
+                <tr><td>16</td><td>Performance</td><td>Caching strategy, query optimization</td></tr>
+                <tr><td>17</td><td>UAT</td><td>Stakeholder validation, feedback loop</td></tr>
+                <tr><td>18</td><td>Deployment Prep</td><td>CI/CD pipeline, backup strategy</td></tr>
+                <tr><td>19</td><td>Pilot Launch</td><td>Limited rollout, monitoring dashboards</td></tr>
+                <tr><td>20</td><td>Final Release</td><td>Documentation, handover, final report</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="task-distribution">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Task Distribution</h2>
+          <p class="section-subtitle">Aligned responsibilities for the project team.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Banan (Frontend + UI + Diagrams + Report)</h6>
+              <ul class="requirements-list">
+                <li>Design system, landing page, dashboards.</li>
+                <li>Wireframes, ERD diagrams, UI kit.</li>
+                <li>Frontend documentation and report visuals.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Tarek (Frontend + Backend + Report)</h6>
+              <ul class="requirements-list">
+                <li>Laravel controllers, routes, and APIs.</li>
+                <li>Frontend integration with charts and tables.</li>
+                <li>Reporting exports and KPI dashboard logic.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Ghufran (Backend + Database + Testing + Report)</h6>
+              <ul class="requirements-list">
+                <li>Database schema, migrations, seeders.</li>
+                <li>Testing strategy and QA documentation.</li>
+                <li>Audit logs, permissions, and security.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hosting">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Hosting Notes</h2>
+          <p class="section-subtitle">Deployment guidance for InfinityFree and Firebase with Laravel.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>InfinityFree</h6>
+              <ul class="requirements-list">
+                <li>Suitable for static demo or lightweight Laravel.</li>
+                <li>Upload public folder contents and configure .htaccess.</li>
+                <li>MySQL available with limited storage.</li>
+                <li>Use queue sync driver and disable heavy jobs.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-reveal>
+            <div class="card-elevated h-100">
+              <h6>Firebase + Laravel</h6>
+              <ul class="requirements-list">
+                <li>Host front-end on Firebase Hosting.</li>
+                <li>Deploy Laravel API on VPS/Render and connect via REST.</li>
+                <li>Use Firebase Storage for report files.</li>
+                <li>Configure CORS and HTTPS for secure API calls.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="section footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div>
+        <strong>Academic Performance Evaluation Platform</strong>
+        <div class="text-muted small">Prepared for ITE_BPR601_F24 - January 2026</div>
+      </div>
+      <div class="d-flex gap-3">
+        <span class="text-muted small">Syrian Virtual University</span>
+        <span class="text-muted small">Quality Assurance Initiative</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
